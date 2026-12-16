@@ -1,5 +1,7 @@
 # Hybrid Microsoft Entra ID & Intune Endpoint Management Lab
 
+📄 **[View Full Step-by-Step Lab Documentation & Screenshots (PDF)](./Lab-Documentation.pdf)**
+
 **Raja Sonkar**
 
 An end-to-end enterprise identity, endpoint management, security, and data-protection homelab built in VMware Workstation. Starting from an on-premises Windows Server Active Directory domain (`homelab.local`), this project extends identity and device governance into Microsoft Entra ID and Microsoft Intune—covering Hybrid Join, Password Writeback, GPO MDM auto-enrollment, compliance enforcement, BitLocker encryption, Win32/Store app deployment, Windows LAPS, Zero Trust Conditional Access, Android Enterprise Work Profile, and Windows BYOD App Protection (MAM).
